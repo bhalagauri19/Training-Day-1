@@ -1,0 +1,330 @@
+1. reverse no.
+class MyJava{
+	public static void main(String[] args){
+	int a=5,b=2;
+	float res1=a/b;
+	System.out.println("res="+res1);
+	float res2=(float)a/b;
+	System.out.println("res="+res2);
+	}
+}
+
+2.find last digit number
+class MyJava{
+	public static void main(String[] args){
+		int no=123;
+		int res=no%10;
+		System.out.println("res="+res);
+	}
+}
+
+3.sum of two digit number
+class MyJava{
+	public static void main(String[] args){
+		int no=45;
+		int n1=no%10;
+		int n2=no/10;
+		int res=n1+n2;
+		System.out.println("res="+res);
+	}
+}
+
+4.sum of three digit
+class MyJava{
+ 	public static void main(String[] args){
+ 		int no=456;
+ 		int n1=no%10;
+ 		   no=no/10;
+ 	    int n2=no%10;
+ 	       no=no/10;
+ 	    int n3=no%10;
+ 	    int res=n1+n2+n3;
+ 	    System.out.println("res="+res);    
+ 	}
+}
+
+
+5.sum of five digit number
+class MyJava{
+ 	public static void main(String[] args){
+ 		int no=45678;
+ 		int n1=no%10;
+ 		    no=no/10;
+ 	    int n2=no%10;
+ 	        no=no/10;
+ 	    int n3=no%10;
+ 	        no=no/10;
+ 	    int n4=no%10;
+ 	        no=no/10;
+ 	    int n5=no%10;
+ 	    int res=n1+n2+n3+n4+n5;
+ 	    System.out.println("res="+res);    
+ 	}
+}
+
+6. reverse of five digit number
+class MyJava{
+ 	public static void main(String[] args){
+ 		int no=45678;
+ 		int n1=no%10;
+ 		    no=no/10;
+ 	    int n2=no%10;
+ 	        no=no/10;
+ 	    int n3=no%10;
+ 	        no=no/10;
+ 	    int n4=no%10;
+ 	        no=no/10;
+ 	    int n5=no%10;
+ 	    int res=n1*10000+n2*1000+n3*100+n4*10+n5*n1;
+ 	    System.out.println("res="+res);    
+ 	}
+}
+
+7. reverse a number
+class MyJava{
+	public static void main (String[] args){
+		int no=198;
+		int rem,rev=0;
+		while(no>0){
+			rem=no%10;
+			rev=rev*10+rem;
+			no=no/10;
+		}
+		System.out.println(rev);
+	}
+}
+
+8.count no. of digit
+class MyJava{
+	public static void main (String[] args){
+		int no=12345;
+		int count=0;
+		while(no!=0){
+			no=no/10;
+			count++;
+		}
+		System.out.println("number of digits:"+count);
+	}
+}
+
+9.sum of digits
+class MyJava{
+ 	public static void main (String[] args){
+ 		int no=198;
+ 		int rem,sum=0;
+ 		while(no>0){
+	rem=no%10;
+    sum=sum+rem;
+		no=no/10;
+ 		}
+		System.out.println(sum);
+ 	}
+ }
+
+ 10.check no.is palindrome
+class MyJava{
+ 	public static void main (String[] args){
+ 		int no=121;
+ 		int save=no;
+ 		int rem,rev=0;
+ 		while(no>0){
+	rem=no%10;
+	rev=rev*10+rem;
+		no=no/10;
+ 		}
+ 		if(save==rev){
+ 			System.out.println("number is palindrome");
+ 		}
+ 		else{
+ 			System.out.println("number is not palindrome");
+ 		}
+ 	}
+ }
+
+ 11.print all the numbers from 1 to 10000 which is palindrome
+class MyJava{
+   public static void main(String[] args){
+		for(int i=1;i<=10000;i++){
+			int no=i;
+			int save=no;
+ 		class MyJava{
+	int rem,rev=0;
+ 		while(no>0){
+	rem=no%10;
+	rev=rev*10+rem;
+		no=no/10;
+ 		}
+ 		if(save==rev){
+ 			System.out.println("number is palindrome"+i);
+ 		}
+ 	}
+ }
+}
+
+12.Check number is armstrong
+class MyJava{
+	public static void main(String[] args){
+		int no=370;
+		int save=no;
+		 int count=0;
+		//count logic
+		while (no>0){
+			no=no/10;
+			count++;
+	}
+no=save;
+ int sum=0;
+while(no>0){
+	int rem=no%10;
+	sum=sum+(int)Math.pow(rem,count);
+	no=no/10;
+}
+if(sum==save){
+	System.out.println("number is armstrong");
+}
+else{
+ System.out.println("number is  not armstrong");
+}
+}
+}
+
+
+13.print all the numbers from 1 to 10000 which is armstrong
+class MyJava{
+	public static void main(String[] args){
+		for(int i=1;i<=10000;i++){
+        int no=i;
+		int save=no;
+		 int count=0;
+		//count logic
+		while (no>0){
+			no=no/10;
+			count++;
+	}
+no=save;
+ int sum=0;
+while(no>0){
+	int rem=no%10;
+	sum=sum+(int)Math.pow(rem,count);
+	no=no/10;
+}
+if(sum==save){
+	System.out.println("number is armstrong"+i);
+}
+}
+}
+}
+		
+
+HOMEWORK//
+1.FIND FACTORIAL OF ANY NUMBER
+class MyJava{
+	public static void main(String[] args){
+		int num=7;
+		int fact=1;
+		for(int i=1;i<=num;i++){
+			fact=fact*i;
+		}
+		System.out.println("Factorial of " + num + " is: " + fact);
+	}
+}
+
+2.PRINT SUM OF EVEN NUMBERS FROM 1 TO 20
+ class MyJava{
+	public static void main(String[] args){
+		int sum=0;
+		for(int i=1;i<=20;i++){
+			if(i%2==0){
+				sum=sum+i;
+			}
+		}
+			System.out.println("Sum of even numbers : " + sum);
+}
+		}
+
+3. PRINT SUM OF NUMBERS ANY NUMBER
+
+		class MyJava{
+	public static void main(String[] args){
+		int num=123;
+		int sum=0;
+		  while (num > 0) {
+            int rem = num % 10;
+            sum = sum + rem;
+            num = num / 10;
+        }
+
+        System.out.println("Sum of digits = " + sum);
+    }
+}
+
+4.PRINT FIBONACCI SERIES
+
+class MyJava {
+    public static void main(String[] args) {
+        int a = 0, b = 1, c;
+        int n = 10;
+        System.out.print("Fibonacci Series: ");
+        for (int i = 1; i <= n; i++) {
+            System.out.print(a + " ");
+            c = a + b;
+            a = b;
+            b = c;
+        }
+    }
+}
+
+5.FIND THE SUM OF FOLLOWING SERIES SUM=1+X/1+ X^2/2+ X^3/3+...+X^N/N
+
+class MyJava{
+    public static void main(String[] args) {
+        int x = 2;
+        int n = 5;
+        double sum = 1;
+        for (int i = 1; i <= n; i++) {
+            sum = sum + (Math.pow(x, i) / i);
+        }
+        System.out.println("Sum of series = " + sum);
+    }
+}
+
+6.FIND THE SUM OF FOLLOWING SERIES SUM=1+X/1! + X^2/2! + X^3/3! +...+X^N/N!
+
+class MyJava{
+     public static void main(String[] args) {
+         int x = 3;
+        int n = 6;
+         double sum = 1;
+         double fact=1;
+         for (int i = 1; i <= n; i++) {
+         	fact=fact*i;
+             sum = sum + (Math.pow(x, i) / i);
+         }
+         System.out.println("Sum of series = " + sum);
+     }
+ }
+
+7.PRINT NUMBERS IN REVERSE ORDER WITH DIFFERENCE TWO
+
+class MyJava {
+    public static void main(String[] args) {
+        for (int i = 30; i >= 2; i = i - 2) {
+            System.out.print(i + " ");
+        }
+    }
+}
+
+
+8.MULTIPLY TWO POSITIVE NUMBERS WITHOUT USING * OPERATOR
+
+class MyJava {
+    public static void main(String[] args) {
+        int a = 18;
+        int b = 4;
+        int result = 0;
+        for (int i = 1; i <= b; i++) {
+            result = result + a;
+        }
+        System.out.println("Multiplication = " + result);
+    }
+}
